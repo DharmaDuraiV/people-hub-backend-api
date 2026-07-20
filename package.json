@@ -1,0 +1,21 @@
+{
+  "name": "people-hub",
+  "version": "1.0.0",
+  "description": "People Hub API - Backend Take-Home Assessment",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "json2csv": "^6.0.0-alpha.2",
+    "mysql2": "^3.23.1",
+    "sequelize": "^6.37.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
